@@ -3,5 +3,9 @@
 Как вариант, можно добавить лояльности персонажу. Данные о лояльности хранятся в таблице **mercenary_owner**.  
 Запрос, который установит по 1000000000 очков лояльности для каждого типа наемников:
 ```sql
-UPDATE `mercenary_owner` SET `arch_faith` = '1000000000', `spear_faith` = '1000000000', `sword_faith` = '1000000000' WHERE `mercenary_owner`.`char_id` = 150005
+UPDATE `mercenary_owner`
+SET `arch_faith` = '1000000000',
+`spear_faith` = '1000000000',
+`sword_faith` = '1000000000'
+WHERE `mercenary_owner`.`char_id` = 150005
 ```
