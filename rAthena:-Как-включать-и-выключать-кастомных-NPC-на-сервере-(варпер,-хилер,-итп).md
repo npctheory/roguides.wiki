@@ -24,5 +24,8 @@ npc: npc/custom/resetnpc.txt
 ```
 Разкомментировали. Сохранили файл. Запускаете runserver.bat. Ребилд солюшена делать не надо.  
 Координаты NPC, которого вы включали, вы смотрите в самом файле скрипта, включенного вами NPC:  
-Например вы включали Reset Girl. Тогда вы смотрите файл **npc/custom/resetnpc.txt** строчка 14: `prontera,150,193,4	script	Reset Girl`.  
+Например вы включали Reset Girl. Тогда вы смотрите файл **npc/custom/resetnpc.txt** строчка 14:
+```cpp
+prontera,150,193,4	script	Reset Girl
+```  
 Вот они, координаты вашей Reset Girl.  
