@@ -2,6 +2,26 @@
 Файлы, ответственные за "версию" пакетов, используемых на сервере rAthena:  
 * **src/config/packets.hpp**, в котором объявляется переменная PACKETVER.
 * **src/custom/defines_pre.hpp**, где по инструкции, значение PACKETVER надо переопределять, когда это необходимо (можно переопределять и в packets.hpp, если вы не собираетесь качать обновления с Github).  
+
+Пример файла defines_pre.hpp с переопределенной PACKETVER:
+```cpp
+// Copyright (c) rAthena Dev Teams - Licensed under GNU GPL
+// For more information, see LICENCE in the main folder
+
+#ifndef CONFIG_CUSTOM_DEFINES_PRE_HPP
+#define CONFIG_CUSTOM_DEFINES_PRE_HPP
+
+/**
+ * rAthena configuration file (http://rathena.org)
+ * For detailed guidance on these check http://rathena.org/wiki/SRC/config/
+ **/
+
+// Redefine PACKETVER
+#undef PACKETVER
+#define PACKETVER 20200401
+
+#endif /* CONFIG_CUSTOM_DEFINES_PRE_HPP */
+```
 ### Допустимые значения PACKETVER
 <details>
   <summary>Какие значения PACKETVER используются в коде rAthena</summary>
