@@ -1,6 +1,6 @@
 
 Файл **src/config/packets.hpp** есть переменная PACKETVER. Она и определяет версию пакетов, которая будет использоваться на сервере.  
-Файл **src/custom/defines_pre.hpp**, где по инструкция нам говорит, значение PACKETVER надо переопределять.  
+Файл **src/custom/defines_pre.hpp**, где по инструкции, значение PACKETVER надо переопределять (можно и в packets.hpp, если вы не качаете с гитхаба обновления).  
 ### Какую версию ragexe.exe выбрать для PACKETVER
 <details>
   <summary>Какие версии PACKETVER вообще есть</summary>
