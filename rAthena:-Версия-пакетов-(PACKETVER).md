@@ -4,7 +4,7 @@
 * **src/config/packets.hpp**, в котором объявляется переменная PACKETVER.
 * **src/custom/defines_pre.hpp**, где по инструкции, значение PACKETVER надо переопределять, когда это необходимо (можно переопределять и в packets.hpp, если вы не собираетесь качать обновления с Github).  
 
-Пример файла defines_pre.hpp с переопределенной PACKETVER:
+Пример файла defines_pre.hpp, где я поменял значение PACKETVER на 20200401:
 ```cpp
 #ifndef CONFIG_CUSTOM_DEFINES_PRE_HPP
 #define CONFIG_CUSTOM_DEFINES_PRE_HPP
